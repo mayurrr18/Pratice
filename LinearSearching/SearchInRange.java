@@ -2,6 +2,7 @@ public class SearchInRange {
     public static void main(String arg[]){
       int[] arr={2,4,56,4,6};
       int ans=LinearSearch(arr,5,0,4);
+      System.out.println(ans);
     }
 
     static int LinearSearch(int[] arr,int target,int start,int end){
