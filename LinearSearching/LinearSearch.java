@@ -6,7 +6,7 @@ public class LinearSearch{
                 return i;
             }
         }
-        return -1;//when index not found
+        return Integer.MAX_VALUE;//when index not found
     }
 
     public static void main(String[] args) {
