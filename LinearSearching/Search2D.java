@@ -8,6 +8,8 @@ public class Search2D {
               };
               
               System.out.println(Arrays.toString(search(arr, 45)));
+
+              System.out.println(max(arr));
     }
 
 
@@ -25,4 +27,18 @@ public class Search2D {
     }
 
 
+
+
+      static int max(int[][] arr){
+        int max=Integer.MIN_VALUE;
+        for(int[] num:arr){
+            for(int element:num){
+                if(element>max){
+                    max=element;
+                }
+            }
+        }
+        return max;
+
+      }
 }
